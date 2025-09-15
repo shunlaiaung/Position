@@ -1,0 +1,46 @@
+body {
+    background-color: aliceblue;
+    padding: 100px;
+   
+   
+}
+.box-container {
+    display: flex;
+    width: 500px;
+    height: 500px;
+    border: 1px solid teal;
+    background-color: aqua;
+    position: relative;
+}
+.box1 {
+    background-color: #56cf6c;
+    width: 100px;
+    height: 100px;
+}
+.box2 {
+    background-color:#569DCF ;
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    left: 100%;
+    transform: translate(-100%);
+}
+.box3 {
+    background-color: #cf5656;
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    top: 100%;
+    transform: translateY(-100%);
+
+}
+.box4 {
+    background-color:black;
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    bottom:0;
+    right: 0;
+    
+   
+}
